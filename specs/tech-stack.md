@@ -1,0 +1,4 @@
+# Expo / React Native
+TypeScript, Expo Router, StyleSheet, safe area insets, Expo Font with Playfair Display and Manrope, 18 px controls, 56 px primary actions, amber on dark espresso with ivory text. AsyncStorage holds demo bookings on this device only. Use fictional contact details. Playwright Core for web checks.
+Customer(name, phone) owns bookings. Booking(id, date, time, guests, table, status) reserves a Table(number, seats). Optional PreOrder contains OrderItems(menu item, quantity). MenuItem(name, category, price in UZS, prep minutes) and tables use local fixtures.
+Run npm ci --legacy-peer-deps then npm run web or npm start.

@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Silk Road Kitchen",
+    "slug": "silk-road-kitchen",
+    "scheme": "silkroad",
+    "plugins": ["expo-router"],
+    "web": { "bundler": "metro" }
+  }
+}

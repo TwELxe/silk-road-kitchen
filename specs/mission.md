@@ -1,0 +1,3 @@
+# Silk Road Kitchen
+Guests in Tashkent can reserve a table, add dishes and cancel if plans change. The manager can release cancelled tables. The simulated kitchen receives quantities and preparation times two hours or more before arrival. Success in this demo means one confirmation per reservation, correct totals and no overlap for a table. A production pilot would compare no-shows and wait times with the previous month.
+Payments, accounts, live staff tools and remote synchronization are outside this lab.
